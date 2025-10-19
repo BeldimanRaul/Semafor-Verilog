@@ -1,0 +1,99 @@
+m255
+K4
+z2
+!s11f vlog 2020.1 2020.02, Feb 28 2020
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 dC:/ed/lab4/debug/sim
+vsemafor
+!s110 1744746561
+!i10b 1
+!s100 U15kJJQh[gnS;^LF_5mjS1
+Z1 !s11b Dg1SIo80bB@j0V0VzS_@n1
+IX>TN2S8Y_FdK3@N:fB]H[0
+Z2 VDg1SIo80bB@j0V0VzS_@n1
+Z3 dC:/ed/semafor/debug/sim
+w1744739580
+8../../hdl/semafor.v
+F../../hdl/semafor.v
+!i122 36
+L0 11 90
+Z4 OV;L;2020.1;71
+r1
+!s85 0
+31
+Z5 !s108 1744746561.000000
+!s107 ../../hdl/semafor.v|
+!s90 -reportprogress|300|../../hdl/semafor.v|
+!i113 1
+Z6 tCvgOpt 0
+vsemafortb
+!s110 1744746562
+!i10b 1
+!s100 S=I<Bl9mZec]ahS:KV3Wa2
+R1
+IbJnJLX17TYL9VY^iVGcne2
+R2
+R3
+w1744746489
+8../hdl/semafortb.v
+F../hdl/semafortb.v
+!i122 37
+L0 13 83
+R4
+r1
+!s85 0
+31
+R5
+!s107 ../hdl/semafortb.v|
+!s90 -reportprogress|300|../hdl/semafortb.v|
+!i113 1
+R6
+vvot3
+Z7 !s110 1742326649
+!i10b 1
+!s100 1:zg65OhB8@cbYke]X_T81
+R1
+I7E`36U15;EI_`SFCFHB9N1
+R2
+R0
+Z8 w1741932751
+8../../hdl/vot3.v
+F../../hdl/vot3.v
+!i122 0
+L0 10 11
+R4
+r1
+!s85 0
+31
+!s108 1742326648.000000
+!s107 ../../hdl/vot3.v|
+!s90 -reportprogress|300|../../hdl/vot3.v|
+!i113 1
+R6
+vvot3_test
+R7
+!i10b 1
+!s100 gk`9[U5QZ0:cEYK6QVaNB1
+R1
+I2RC99@i=hn1>;^Q?R>B]41
+R2
+R0
+R8
+8../hdl/vot3_test.v
+F../hdl/vot3_test.v
+!i122 1
+L0 10 23
+R4
+r1
+!s85 0
+31
+!s108 1742326649.000000
+!s107 ../hdl/vot3_test.v|
+!s90 -reportprogress|300|../hdl/vot3_test.v|
+!i113 1
+R6
